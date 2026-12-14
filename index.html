@@ -1,10 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+  <script>
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  </script>
 
-  <!-- Google Analytics -->
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3LQFGW65CC"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -18,7 +20,6 @@
   </script>
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Srećko Đurašinović | Research Fellow at Monash University</title>
 
@@ -29,7 +30,6 @@
 
   <link rel="canonical" href="https://sodvc2226.github.io/">
 
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -64,16 +64,14 @@
   }
   </script>
 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
   >
 
   <style>
-
-    /* ===================================================== */
-    /* GLOBAL                                                */
-    /* ===================================================== */
 
     :root {
       --accent: #6654b8;
@@ -101,7 +99,7 @@
     }
 
     html {
-      scroll-behavior: smooth;
+      scroll-behavior: auto;
     }
 
     body {
@@ -117,7 +115,9 @@
         sans-serif;
 
       background: var(--page);
+
       color: var(--ink);
+
       line-height: 1.65;
 
       -webkit-font-smoothing: antialiased;
@@ -125,7 +125,9 @@
 
     a {
       color: var(--accent-dark);
+
       text-decoration-thickness: 1px;
+
       text-underline-offset: 3px;
     }
 
@@ -133,20 +135,23 @@
       color: var(--accent);
     }
 
-
     /* ===================================================== */
     /* HEADER                                                */
     /* ===================================================== */
 
     header {
       background: var(--header);
+
       color: var(--header-text);
 
       padding: 3.2rem 2rem;
 
       display: flex;
+
       align-items: center;
+
       justify-content: center;
+
       gap: 2.8rem;
 
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -154,14 +159,18 @@
 
     img.profile {
       width: 170px;
+
       height: 170px;
 
       object-fit: cover;
+
       border-radius: 24px;
 
       flex: 0 0 auto;
 
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
+      box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.24);
+
       border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
@@ -175,8 +184,11 @@
       color: var(--header-text);
 
       font-size: 2.25rem;
+
       line-height: 1.15;
+
       letter-spacing: -0.035em;
+
       font-weight: 700;
     }
 
@@ -184,16 +196,19 @@
       color: var(--header-muted);
 
       margin-top: 0.7rem;
+
       margin-bottom: 0;
     }
 
     header strong {
       color: var(--header-text);
+
       font-weight: 600;
     }
 
     header a {
       color: #c9bdf8;
+
       text-decoration: none;
     }
 
@@ -201,14 +216,15 @@
       color: #ffffff;
     }
 
-
     /* ===================================================== */
     /* SOCIAL LINKS                                          */
     /* ===================================================== */
 
     p.social-links {
       display: flex;
+
       gap: 0.7rem;
+
       flex-wrap: wrap;
 
       margin-top: 1.5rem;
@@ -216,16 +232,21 @@
 
     p.social-links a {
       display: inline-flex;
+
       align-items: center;
+
       gap: 0.45rem;
 
       padding: 0.42rem 0.7rem;
 
       border: 1px solid rgba(255, 255, 255, 0.16);
+
       border-radius: 7px;
 
       color: #e5e1f6;
+
       font-size: 0.9rem;
+
       text-decoration: none;
 
       transition:
@@ -236,10 +257,11 @@
 
     p.social-links a:hover {
       background: rgba(255, 255, 255, 0.08);
+
       border-color: rgba(255, 255, 255, 0.28);
+
       color: white;
     }
-
 
     /* ===================================================== */
     /* TAB NAVIGATION                                        */
@@ -247,11 +269,15 @@
 
     .tab-nav {
       position: sticky;
+
       top: 0;
+
       z-index: 100;
 
       display: flex;
+
       justify-content: center;
+
       gap: 0.3rem;
 
       padding: 0.65rem 1rem;
@@ -259,6 +285,7 @@
       background: rgba(250, 248, 244, 0.92);
 
       backdrop-filter: blur(14px);
+
       -webkit-backdrop-filter: blur(14px);
 
       border-bottom: 1px solid var(--line);
@@ -266,16 +293,21 @@
 
     .tab-button {
       appearance: none;
+
       border: 0;
+
       background: transparent;
 
       color: #66636b;
 
       padding: 0.62rem 1rem;
+
       border-radius: 7px;
 
       font-family: inherit;
+
       font-size: 0.95rem;
+
       font-weight: 600;
 
       cursor: pointer;
@@ -287,14 +319,24 @@
 
     .tab-button:hover {
       color: var(--ink);
+
       background: rgba(102, 84, 184, 0.07);
+    }
+
+    .tab-button:focus:not(:focus-visible) {
+      outline: none;
+    }
+
+    .tab-button:focus-visible {
+      outline: 2px solid var(--accent-dark);
+      outline-offset: 3px;
     }
 
     .tab-button.active {
       color: var(--accent-dark);
+
       background: var(--accent-soft);
     }
-
 
     /* ===================================================== */
     /* MAIN                                                  */
@@ -302,21 +344,26 @@
 
     main {
       max-width: var(--max-width);
+
       min-height: 460px;
 
       margin: 2rem auto;
+
       padding: 2.6rem 3rem 3.2rem;
 
       background: var(--surface);
 
       border: 1px solid var(--line);
+
       border-radius: 14px;
 
-      box-shadow: 0 10px 32px rgba(36, 32, 25, 0.035);
+      box-shadow:
+        0 10px 32px rgba(36, 32, 25, 0.035);
     }
 
     .tab-section {
       display: none;
+
       animation: fadeIn 0.18s ease;
     }
 
@@ -325,6 +372,7 @@
     }
 
     @keyframes fadeIn {
+
       from {
         opacity: 0;
         transform: translateY(2px);
@@ -334,20 +382,24 @@
         opacity: 1;
         transform: translateY(0);
       }
+
     }
 
     h2 {
       margin: 0 0 2rem;
+
       padding-bottom: 0.85rem;
 
       border-bottom: 1px solid var(--line);
 
       color: var(--ink);
+
       font-size: 1.75rem;
+
       line-height: 1.2;
+
       letter-spacing: -0.025em;
     }
-
 
     /* ===================================================== */
     /* RESEARCH                                              */
@@ -357,6 +409,7 @@
       margin: 0 0 1.6rem;
 
       color: var(--muted);
+
       font-size: 1rem;
     }
 
@@ -384,13 +437,17 @@
       content: "";
 
       position: absolute;
+
       left: 0;
+
       top: 1.7rem;
 
       width: 4px;
+
       height: 30px;
 
       border-radius: 10px;
+
       background: var(--accent);
     }
 
@@ -404,7 +461,9 @@
       color: var(--ink);
 
       font-size: 1.08rem;
+
       line-height: 1.4;
+
       letter-spacing: -0.01em;
     }
 
@@ -412,37 +471,41 @@
       margin: 0;
 
       color: var(--muted);
+
       line-height: 1.65;
     }
 
-
     /* ===================================================== */
-    /* PUBLICATION HEADINGS                                  */
+    /* SUBSECTION HEADINGS                                   */
     /* ===================================================== */
 
-    #publications h3 {
+    #panel-publications h3 {
+
       margin: 2.4rem 0 1.2rem;
 
       color: var(--ink);
 
       font-size: 1.12rem;
+
       letter-spacing: -0.01em;
     }
 
-    #publications h3::after {
+    #panel-publications h3::after {
+
       content: "";
 
       display: block;
 
       width: 34px;
+
       height: 3px;
 
       margin-top: 0.45rem;
 
       border-radius: 5px;
+
       background: var(--accent);
     }
-
 
     /* ===================================================== */
     /* PUBLICATIONS                                          */
@@ -452,13 +515,19 @@
       list-style: none;
 
       padding-left: 0;
+
       margin-left: 0;
     }
 
     .publist > li {
       position: relative;
 
-      padding: 0.55rem 0 0.55rem 3rem;
+      padding:
+        0.55rem
+        0
+        0.55rem
+        3rem;
+
       margin-bottom: 0.25rem;
 
       color: #333139;
@@ -468,24 +537,27 @@
       content: "[" attr(data-number) "]";
 
       position: absolute;
+
       left: 0;
+
       top: 0.55rem;
 
       color: var(--accent);
 
       font-weight: 650;
+
       font-size: 0.9rem;
     }
 
     .publist strong a {
       color: #332c67;
+
       text-decoration-color: rgba(51, 44, 103, 0.3);
     }
 
     .publist strong a:hover {
       color: var(--accent);
     }
-
 
     /* ===================================================== */
     /* PUBLICATION RESOURCE LINKS                            */
@@ -494,9 +566,11 @@
     .pub-links {
       display: inline-flex;
       flex-wrap: wrap;
+
       gap: 0.35rem;
 
       margin-left: 0.55rem;
+
       vertical-align: middle;
     }
 
@@ -506,59 +580,55 @@
       padding: 0.1rem 0.38rem;
 
       border: 1px solid #cfc8e7;
+
       border-radius: 4px;
 
       background: #f7f5fc;
+
       color: var(--accent-dark);
 
       font-size: 0.72em;
+
       line-height: 1.35;
+
       font-weight: 600;
 
       text-decoration: none;
-      letter-spacing: 0.01em;
 
-      transition:
-        background 0.15s ease,
-        border-color 0.15s ease,
-        color 0.15s ease;
+      letter-spacing: 0.01em;
     }
 
     .pub-link:hover {
       background: var(--accent);
+
       border-color: var(--accent);
+
       color: white;
     }
 
-
     /* ===================================================== */
-    /* TALKS & EVENTS                                        */
+    /* EVENTS                                                */
     /* ===================================================== */
 
-    #events .event-year {
+    #panel-events .event-year {
       display: flex;
       align-items: center;
       gap: 1rem;
-
       margin: 2.1rem 0 0.65rem;
-
       color: var(--accent-dark);
-
       font-size: 1.25rem;
       font-weight: 700;
       letter-spacing: -0.02em;
     }
 
-    #events .event-year:first-of-type {
+    #panel-events .event-year:first-of-type {
       margin-top: 0;
     }
 
-    #events .event-year::after {
+    #panel-events .event-year::after {
       content: "";
-
       height: 1px;
       flex: 1;
-
       background: var(--line);
     }
 
@@ -570,12 +640,9 @@
 
     .event-item {
       display: grid;
-
       grid-template-columns: 3.5rem minmax(0, 1fr);
       gap: 1rem;
-
       padding: 0.95rem 0;
-
       border-bottom: 1px solid var(--line);
     }
 
@@ -585,17 +652,14 @@
 
     .event-month {
       color: var(--muted);
-
       font-size: 0.88rem;
       font-weight: 600;
-
       padding-top: 0.12rem;
     }
 
     .event-name {
-      color: var(--ink);
-
       font-weight: 600;
+      color: var(--ink);
       line-height: 1.45;
     }
 
@@ -611,37 +675,26 @@
 
     .event-meta {
       color: var(--muted);
-
       font-size: 0.89rem;
-
       margin-top: 0.18rem;
     }
-
-
-    /* Event roles and resource links */
 
     .event-actions {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-
       gap: 0.4rem;
-
       margin-top: 0.45rem;
     }
 
     .event-role {
       display: inline-flex;
       align-items: center;
-
       padding: 0.1rem 0.48rem;
-
       border-radius: 4px;
-      border: 1px solid var(--line);
-
       background: var(--surface-soft);
+      border: 1px solid var(--line);
       color: var(--muted);
-
       font-size: 0.76rem;
       font-weight: 600;
       line-height: 1.5;
@@ -657,25 +710,16 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-
       padding: 0.1rem 0.48rem;
-
       border: 1px solid #cfc8e7;
       border-radius: 4px;
-
       background: #f7f5fc;
       color: var(--accent-dark);
-
       font-size: 0.76rem;
       font-weight: 600;
       line-height: 1.5;
-
       text-decoration: none;
-
-      transition:
-        background 0.15s ease,
-        border-color 0.15s ease,
-        color 0.15s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
 
     .event-link:hover {
@@ -684,39 +728,42 @@
       color: white;
     }
 
-    .event-link i {
-      font-size: 0.72rem;
-    }
+    .event-link i { font-size: 0.72rem; }
 
     .event-talk {
-      margin: 0.35rem 0 0;
-
+      margin: 0.3rem 0 0;
       color: var(--muted);
-
       font-size: 0.91rem;
       font-style: italic;
       line-height: 1.5;
     }
 
+    @media (max-width: 700px) {
+      .event-item {
+        grid-template-columns: 2.5rem minmax(0, 1fr);
+        gap: 0.75rem;
+      }
+    }
 
     /* ===================================================== */
     /* TEACHING                                              */
     /* ===================================================== */
 
-    #teaching ul {
+    #panel-teaching ul {
       list-style: none;
+
       padding-left: 0;
     }
 
-    #teaching li {
+    #panel-teaching li {
       padding: 0.8rem 0;
+
       border-bottom: 1px solid var(--line);
     }
 
-    #teaching li:last-child {
+    #panel-teaching li:last-child {
       border-bottom: none;
     }
-
 
     /* ===================================================== */
     /* CONTACT                                               */
@@ -724,6 +771,7 @@
 
     .contact-item {
       padding: 1rem 0;
+
       margin: 0;
 
       border-bottom: 1px solid var(--line);
@@ -732,7 +780,6 @@
     .contact-item:last-child {
       border-bottom: none;
     }
-
 
     /* ===================================================== */
     /* FOOTER                                                */
@@ -748,7 +795,6 @@
       font-size: 0.82rem;
     }
 
-
     /* ===================================================== */
     /* MOBILE                                                */
     /* ===================================================== */
@@ -757,16 +803,19 @@
 
       header {
         flex-direction: column;
+
         align-items: center;
 
         text-align: center;
 
         gap: 1.5rem;
+
         padding: 2.3rem 1.2rem;
       }
 
       img.profile {
         width: 145px;
+
         height: 145px;
 
         border-radius: 20px;
@@ -784,6 +833,7 @@
         justify-content: flex-start;
 
         overflow-x: auto;
+
         scrollbar-width: none;
       }
 
@@ -801,6 +851,7 @@
 
       main {
         margin: 1rem;
+
         padding: 1.6rem 1.3rem 2.4rem;
 
         border-radius: 10px;
@@ -822,21 +873,11 @@
         margin-left: 0.3rem;
       }
 
-      .event-item {
-        grid-template-columns: 2.5rem minmax(0, 1fr);
-        gap: 0.75rem;
-      }
-
-      .event-actions {
-        gap: 0.35rem;
-      }
-
     }
 
   </style>
 
 </head>
-
 
 <body>
 
@@ -864,11 +905,7 @@
 
         <a href="https://research.monash.edu/en/persons/james-saunderson/">
           James Saunderson
-        </a>
-
-        and
-
-        <a href="https://www.damtp.cam.ac.uk/user/hf323/">
+        </a> and <a href="https://www.damtp.cam.ac.uk/user/hf323/">
           Hamza Fawzi.
         </a>
 
@@ -923,35 +960,53 @@
 
   </header>
 
-
   <!-- ====================================================== -->
   <!-- TAB NAVIGATION                                         -->
   <!-- ====================================================== -->
 
   <nav class="tab-nav">
 
-    <button class="tab-button active" data-tab="home" type="button">
+    <button
+      class="tab-button active"
+      data-tab="home"
+      type="button"
+    >
       Home
     </button>
 
-    <button class="tab-button" data-tab="publications" type="button">
+    <button
+      class="tab-button"
+      data-tab="publications"
+      type="button"
+    >
       Publications
     </button>
 
-    <button class="tab-button" data-tab="events" type="button">
+    <button
+      class="tab-button"
+      data-tab="events"
+      type="button"
+    >
       Talks &amp; Events
     </button>
 
-    <button class="tab-button" data-tab="teaching" type="button">
+    <button
+      class="tab-button"
+      data-tab="teaching"
+      type="button"
+    >
       Teaching
     </button>
 
-    <button class="tab-button" data-tab="contact" type="button">
+    <button
+      class="tab-button"
+      data-tab="contact"
+      type="button"
+    >
       Contact
     </button>
 
   </nav>
-
 
   <!-- ====================================================== -->
   <!-- MAIN CONTENT                                           -->
@@ -959,12 +1014,14 @@
 
   <main>
 
-
     <!-- ==================================================== -->
     <!-- HOME / RESEARCH                                      -->
     <!-- ==================================================== -->
 
-    <section id="home" class="tab-section active">
+    <section
+      id="panel-home"
+      class="tab-section active"
+    >
 
       <h2>Research</h2>
 
@@ -976,7 +1033,9 @@
 
         <div class="research-item">
 
-          <h3>Polynomial and semidefinite optimization</h3>
+          <h3>
+            Polynomial and semidefinite optimization
+          </h3>
 
           <p>
             Exploitation of algebraic and convex structure to obtain stronger
@@ -987,7 +1046,9 @@
 
         <div class="research-item">
 
-          <h3>Christoffel–Darboux kernel methods</h3>
+          <h3>
+            Christoffel–Darboux kernel methods
+          </h3>
 
           <p>
             Strengthening low-order Moment–SOS relaxations,
@@ -999,7 +1060,9 @@
 
         <div class="research-item">
 
-          <h3>Applications in machine learning and quantum optimization</h3>
+          <h3>
+            Applications in machine learning and quantum optimization
+          </h3>
 
           <p>
             Neural network verification,
@@ -1013,30 +1076,33 @@
 
     </section>
 
-
     <!-- ==================================================== -->
     <!-- PUBLICATIONS                                         -->
     <!-- ==================================================== -->
 
-    <section id="publications" class="tab-section">
+    <section
+      id="panel-publications"
+      class="tab-section"
+    >
 
-      <h2>Publications</h2>
+      <h2>
+        Publications
+      </h2>
 
-
-      <!-- Submitted papers -->
-
-      <h3>Submitted</h3>
+      <h3>
+        Submitted
+      </h3>
 
       <ol class="publist">
 
         <li>
 
           <strong>
+
             <a href="https://arxiv.org/pdf/2611.37119">
-              Rounding Fermionic Moment Relaxations:
-              Improved Gaussian Approximations for Hamiltonians
-              with Classical Interactions
+              Rounding Fermionic Moment Relaxations: Improved Gaussian Approximations for Hamiltonians with Classical Interactions
             </a>
+
           </strong>,
 
           2026
@@ -1046,10 +1112,11 @@
         <li>
 
           <strong>
+
             <a href="https://arxiv.org/pdf/2501.14281">
-              Leveraging the Christoffel–Darboux Kernel
-              to Strengthen Moment–SOS Relaxations
+              Leveraging the Christoffel–Darboux Kernel to Strengthen Moment–SOS Relaxations
             </a>
+
           </strong>,
 
           2025
@@ -1058,20 +1125,21 @@
 
       </ol>
 
-
-      <!-- Conference papers -->
-
-      <h3>Conferences</h3>
+      <h3>
+        Conferences
+      </h3>
 
       <ol class="publist">
 
         <li>
 
           <strong>
+
             <a href="https://arxiv.org/pdf/2509.22879">
               Mixtures Closest to a Given Measure:
               A Semidefinite Programming Approach
             </a>
+
           </strong>,
 
           accepted at ICML
@@ -1114,10 +1182,12 @@
         <li>
 
           <strong>
+
             <a href="https://arxiv.org/pdf/2405.17049">
               Verifying Properties of Binary Neural Networks
               Using Sparse Polynomial Optimization
             </a>
+
           </strong>,
 
           accepted at ICLR,
@@ -1140,20 +1210,20 @@
 
       </ol>
 
-
-      <!-- Journal papers -->
-
-      <h3>Journals</h3>
+      <h3>
+        Journals
+      </h3>
 
       <ol class="publist">
 
         <li>
 
           <strong>
+
             <a href="https://arxiv.org/pdf/2603.00284">
-              Finite convergence of the Moment-SOS hierarchy
-              under hidden convexity
+              Finite convergence of the Moment-SOS hierarchy under hidden convexity
             </a>
+
           </strong>,
 
           <em>Open Journal of Mathematical Optimization</em>,
@@ -1164,9 +1234,11 @@
         <li>
 
           <strong>
+
             <a href="https://link.springer.com/article/10.1007/s10462-026-11661-z">
               On the Robustness Verification of Binary Neural Networks
             </a>
+
           </strong>,
 
           <em>Artificial Intelligence Review</em>,
@@ -1178,525 +1250,212 @@
 
     </section>
 
-
     <!-- ==================================================== -->
-    <!-- TALKS & EVENTS                                       -->
+    <!-- EVENTS                                               -->
     <!-- ==================================================== -->
 
-    <section id="events" class="tab-section">
-
+    <section id="panel-events" class="tab-section">
       <h2>Talks &amp; Events</h2>
 
-
-      <!-- ====================== 2026 ====================== -->
-
       <h3 class="event-year">2026</h3>
-
       <ul class="event-list" aria-label="Events in 2026">
-
-
-        <!-- IMS-NUS -->
-
         <li class="event-item">
-
           <span class="event-month">Dec</span>
-
           <div>
-
-            <div class="event-name">
-              <a
-                href="https://ims.nus.edu.sg/events/optimizationmatrices/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Optimization over Matrices:
-                From Data Science to Quantum Computing
-              </a>
-            </div>
-
-            <div class="event-meta">
-              Institute for Mathematical Sciences (IMS), NUS, Singapore
-            </div>
-
+            <div class="event-name"><a href="https://ims.nus.edu.sg/events/optimizationmatrices/" target="_blank" rel="noopener noreferrer">Optimization over Matrices: From Data Science to Quantum Computing</a></div>
+            <div class="event-meta">Institute for Mathematical Sciences (IMS), NUS, Singapore</div>
             <div class="event-actions">
-
-              <span class="event-role invited">
-                Invited talk
-              </span>
-
-              <a
-                href="assets/slides/OptimMatrices-IMS-Dec2026.pdf"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-file-pdf" aria-hidden="true"></i>
-                Slides
-              </a>
-
+              <span class="event-role invited">Invited talk</span>
+              <a href="assets/slides/OptimMatrices-IMS-Dec2026.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
           </div>
-
         </li>
 
-
-        <!-- AustMS -->
-
         <li class="event-item">
-
           <span class="event-month">Dec</span>
-
           <div>
-
-            <div class="event-name">
-              <a
-                href="https://austms2026.org.au/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                70th Annual Meeting of the Australian Mathematical Society
-                (AustMS)
-              </a>
-            </div>
-
-            <div class="event-meta">
-              University of Western Australia, Perth, Australia
-            </div>
-
+            <div class="event-name"><a href="https://austms2026.org.au/" target="_blank" rel="noopener noreferrer">70th Annual Meeting of the Australian Mathematical Society (AustMS)</a></div>
+            <div class="event-meta">University of Western Australia, Perth, Australia</div>
             <div class="event-actions">
-
-              <span class="event-role">
-                Contributed talk
-              </span>
-
-              <a
-                href="assets/slides/AustMS-Dec2026.pdf"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-file-pdf" aria-hidden="true"></i>
-                Slides
-              </a>
-
+              <span class="event-role">Contributed talk</span>
+              <a href="assets/slides/AustMS-Dec2026.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
           </div>
-
         </li>
 
-
-        <!-- ICML -->
-
         <li class="event-item">
-
           <span class="event-month">Jul</span>
-
           <div>
-
-            <div class="event-name">
-              International Conference on Machine Learning (ICML)
-            </div>
-
-            <div class="event-meta">
-              Seoul, South Korea
-            </div>
-
+            <div class="event-name">International Conference on Machine Learning (ICML)</div>
+            <div class="event-meta">Seoul, South Korea</div>
             <div class="event-actions">
-
-              <span class="event-role">
-                Oral presentation
-              </span>
-
-              <a
-                href="https://icml.cc/media/icml-2026/Slides/71052_ZNS423p.pdf"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-file-pdf" aria-hidden="true"></i>
-                Slides
-              </a>
-
-              <a
-                href="https://icml.cc/virtual/2026/oral/71052"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="fas fa-play" aria-hidden="true"></i>
-                Video
-              </a>
-
-              <a
-                href="https://icml.cc/media/PosterPDFs/ICML%202026/66790.png?t=1782712942.8639698"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-image" aria-hidden="true"></i>
-                Poster
-              </a>
-
+              <span class="event-role">Oral presentation</span>
+              <a href="https://icml.cc/media/icml-2026/Slides/71052_ZNS423p.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
+              <a href="https://icml.cc/virtual/2026/oral/71052" class="event-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-play" aria-hidden="true"></i> Video</a>
+              <a href="https://icml.cc/media/PosterPDFs/ICML%202026/66790.png?t=1782712942.8639698" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-image" aria-hidden="true"></i> Poster</a>
             </div>
-
-            <p class="event-talk">
-              Mixtures Closest to a Given Measure:
-              A Semidefinite Programming Approach
-            </p>
-
+            <p class="event-talk">Mixtures Closest to a Given Measure: A Semidefinite Programming Approach</p>
           </div>
-
         </li>
-
-
-        <!-- SIOPT -->
 
         <li class="event-item">
-
           <span class="event-month">Jun</span>
-
           <div>
-
-            <div class="event-name">
-              SIAM Conference on Optimization (SIOPT)
-            </div>
-
-            <div class="event-meta">
-              Edinburgh, United Kingdom
-            </div>
-
+            <div class="event-name">SIAM Conference on Optimization (SIOPT)</div>
+            <div class="event-meta">Edinburgh, United Kingdom</div>
             <div class="event-actions">
-
-              <span class="event-role invited">
-                Invited talk
-              </span>
-
-              <a
-                href="assets/slides/SIAMOPT-June2026.pdf"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-file-pdf" aria-hidden="true"></i>
-                Slides
-              </a>
-
+              <span class="event-role invited">Invited talk</span>
+              <a href="assets/slides/SIAMOPT-June2026.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
           </div>
-
         </li>
-
       </ul>
-
-
-      <!-- ====================== 2025 ====================== -->
 
       <h3 class="event-year">2025</h3>
-
       <ul class="event-list" aria-label="Events in 2025">
-
-
-        <!-- NUS Mathematics Seminar -->
-
         <li class="event-item">
-
           <span class="event-month">Nov</span>
-
           <div>
-
-            <div class="event-name">
-              Department of Mathematics Seminar, NUS
-            </div>
-
-            <div class="event-meta">
-              National University of Singapore, Singapore ·
-              <time datetime="2025-11-19">19 November</time>
-            </div>
-
+            <div class="event-name">Department of Mathematics Seminar, NUS</div>
+            <div class="event-meta">National University of Singapore, Singapore · <time datetime="2025-11-19">19 November</time></div>
             <div class="event-actions">
-
-              <span class="event-role">
-                Seminar talk
-              </span>
-
-              <a
-                href="assets/slides/NUS-seminar-Nov2025.pdf"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-file-pdf" aria-hidden="true"></i>
-                Slides
-              </a>
-
+              <span class="event-role">Seminar talk</span>
+              <a href="assets/slides/NUS-seminar-Nov2025.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
           </div>
-
         </li>
 
-
-        <!-- ICCV -->
-
         <li class="event-item">
-
           <span class="event-month">Oct</span>
-
           <div>
-
-            <div class="event-name">
-              ICCV – BiVision Workshop
+            <div class="event-name">ICCV – BiVision Workshop</div>
+            <div class="event-meta">Honolulu, USA</div>
+            <div class="event-actions">
+              <a href="assets/slides/BiVision-ShortPaper.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Short paper</a>
             </div>
-
-            <div class="event-meta">
-              Honolulu, USA
-            </div>
-
           </div>
-
         </li>
 
-
-        <!-- ICCOPT -->
-
         <li class="event-item">
-
           <span class="event-month">Jul</span>
-
           <div>
-
-            <div class="event-name">
-              International Conference on Continuous Optimization (ICCOPT)
-            </div>
-
-            <div class="event-meta">
-              Los Angeles, USA
-            </div>
-
+            <div class="event-name">International Conference on Continuous Optimization (ICCOPT)</div>
+            <div class="event-meta">Los Angeles, USA</div>
             <div class="event-actions">
-
-              <span class="event-role invited">
-                Invited talk
-              </span>
-
-              <a
-                href="assets/slides/ICCOPT-Jul2025.pdf"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-file-pdf" aria-hidden="true"></i>
-                Slides
-              </a>
-
+              <span class="event-role invited">Invited talk</span>
+              <a href="assets/slides/ICCOPT-Jul2025.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
           </div>
-
         </li>
 
-
-        <!-- ICLR -->
-
         <li class="event-item">
-
           <span class="event-month">Apr</span>
-
           <div>
-
-            <div class="event-name">
-              International Conference on Learning Representations (ICLR)
-            </div>
-
-            <div class="event-meta">
-              Singapore
-            </div>
-
+            <div class="event-name">International Conference on Learning Representations (ICLR)</div>
+            <div class="event-meta">Singapore</div>
             <div class="event-actions">
-
-              <span class="event-role">
-                Poster presentation
-              </span>
-
-              <a
-                href="https://iclr.cc/media/PosterPDFs/ICLR%202025/30678.png?t=1745287626.8086176"
-                class="event-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="far fa-image" aria-hidden="true"></i>
-                Poster
-              </a>
-
+              <span class="event-role">Poster presentation</span>
+              <a href="https://iclr.cc/media/PosterPDFs/ICLR%202025/30678.png?t=1745287626.8086176" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-image" aria-hidden="true"></i> Poster</a>
             </div>
-
-            <p class="event-talk">
-              Verifying Properties of Binary Neural Networks
-              Using Sparse Polynomial Optimization
-            </p>
-
+            <p class="event-talk">Verifying Properties of Binary Neural Networks Using Sparse Polynomial Optimization</p>
           </div>
-
         </li>
-
-
-        <!-- Konstanz Winter School -->
 
         <li class="event-item">
-
           <span class="event-month">Feb</span>
-
           <div>
-
-            <div class="event-name">
-              Moments, Non-Negative Polynomials, and Algebraic Statistics
-            </div>
-
-            <div class="event-meta">
-              University of Konstanz, Konstanz, Germany
-            </div>
-
+            <div class="event-name">Moments, Non-Negative Polynomials, and Algebraic Statistics</div>
+            <div class="event-meta">University of Konstanz, Konstanz, Germany</div>
             <div class="event-actions">
-
-              <span class="event-role">
-                Winter school
-              </span>
-
+              <span class="event-role">Winter school</span>
             </div>
-
           </div>
-
         </li>
-
-
-        <!-- TENORS -->
 
         <li class="event-item">
-
           <span class="event-month">Feb</span>
-
           <div>
-
-            <div class="event-name">
-              TENORS Learning Week 1
-            </div>
-
-            <div class="event-meta">
-              Inria Université Côte d’Azur, Nice, France
-            </div>
-
+            <div class="event-name">TENORS Learning Week 1</div>
+            <div class="event-meta">Inria Université Côte d’Azur, Nice, France</div>
             <div class="event-actions">
-
-              <span class="event-role">
-                Research school
-              </span>
-
+              <span class="event-role">Research school</span>
             </div>
-
           </div>
-
         </li>
-
       </ul>
-
-
-      <!-- ====================== 2024 ====================== -->
 
       <h3 class="event-year">2024</h3>
-
       <ul class="event-list" aria-label="Events in 2024">
-
         <li class="event-item">
-
           <span class="event-month">Jul</span>
-
           <div>
-
-            <div class="event-name">
-              LAAS Research and Technology Days
+            <div class="event-name">LAAS Research and Technology Days</div>
+            <div class="event-meta">Toulouse, France</div>
+            <div class="event-actions">
+              <a href="assets/slides/RTDAYS-2024.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
-            <div class="event-meta">
-              Toulouse, France
-            </div>
-
           </div>
-
         </li>
-
       </ul>
-
-
-      <!-- ====================== 2023 ====================== -->
 
       <h3 class="event-year">2023</h3>
-
       <ul class="event-list" aria-label="Events in 2023">
-
         <li class="event-item">
-
           <span class="event-month">Jun</span>
-
           <div>
-
-            <div class="event-name">
-              SinFra
+            <div class="event-name">SinFra</div>
+            <div class="event-meta">Toulouse, France</div>
+            <div class="event-actions">
+              <a href="assets/slides/Sinfra-Jun2023.pdf" class="event-link" target="_blank" rel="noopener noreferrer"><i class="far fa-file-pdf" aria-hidden="true"></i> Slides</a>
             </div>
-
-            <div class="event-meta">
-              Toulouse, France
-            </div>
-
           </div>
-
         </li>
-
       </ul>
-
     </section>
-
 
     <!-- ==================================================== -->
     <!-- TEACHING                                             -->
     <!-- ==================================================== -->
 
-    <section id="teaching" class="tab-section">
+    <section
+      id="panel-teaching"
+      class="tab-section"
+    >
 
-      <h2>Teaching</h2>
+      <h2>
+        Teaching
+      </h2>
 
       <ul>
 
         <li>
-
           <strong>SC1015:</strong>
           Introduction to Data Science and Artificial Intelligence,
           2024
-
         </li>
 
         <li>
-
           <strong>SC5010:</strong>
           Introduction to Data Analysis,
           2023
-
         </li>
 
       </ul>
 
     </section>
 
-
     <!-- ==================================================== -->
     <!-- CONTACT                                              -->
     <!-- ==================================================== -->
 
-    <section id="contact" class="tab-section">
+    <section
+      id="panel-contact"
+      class="tab-section"
+    >
 
-      <h2>Contact</h2>
+      <h2>
+        Contact
+      </h2>
 
       <p class="contact-item">
 
@@ -1720,16 +1479,13 @@
 
         Monash University,
         14 Alliance Lane (Building 72),
-        Clayton,
-        VIC 3800,
-        Australia
+        Clayton, VIC 3800, Australia
 
       </p>
 
     </section>
 
   </main>
-
 
   <!-- ====================================================== -->
   <!-- FOOTER                                                 -->
@@ -1745,134 +1501,68 @@
 
   </footer>
 
-
   <!-- ====================================================== -->
   <!-- JAVASCRIPT                                             -->
   <!-- ====================================================== -->
 
   <script>
-
-
-    /* ====================================================== */
-    /* PUBLICATION NUMBERING                                  */
-    /* ====================================================== */
-
-    document.querySelectorAll('.publist').forEach(function(list) {
-
+    // Publication numbering
+    document.querySelectorAll('.publist').forEach(list => {
       const items = list.querySelectorAll(':scope > li');
-      const total = items.length;
-
-      items.forEach(function(item, index) {
-
-        item.setAttribute(
-          'data-number',
-          total - index
-        );
-
+      items.forEach((item, index) => {
+        item.dataset.number = items.length - index;
       });
-
     });
 
-
-    /* ====================================================== */
-    /* TAB NAVIGATION                                         */
-    /* ====================================================== */
-
+    // Tab navigation: fragments do not match panel IDs, so they cannot
+    // trigger the browser's native anchor scrolling.
     const tabButtons = document.querySelectorAll('.tab-button');
     const tabSections = document.querySelectorAll('.tab-section');
+    const allowedTabs = ['home', 'publications', 'events', 'teaching', 'contact'];
 
-    function showTab(tabName) {
-
-      tabSections.forEach(function(section) {
-        section.classList.remove('active');
-      });
-
-      tabButtons.forEach(function(button) {
-        button.classList.remove('active');
-      });
-
-      const selectedSection = document.getElementById(tabName);
-
-      const selectedButton = document.querySelector(
-        '.tab-button[data-tab="' + tabName + '"]'
-      );
-
-      if (selectedSection) {
-        selectedSection.classList.add('active');
-      }
-
-      if (selectedButton) {
-        selectedButton.classList.add('active');
-      }
-
-      if (tabName === 'home') {
-
-        history.replaceState(
-          null,
-          '',
-          window.location.pathname
-        );
-
-      } else {
-
-        history.replaceState(
-          null,
-          '',
-          '#' + tabName
-        );
-
-      }
-
-      window.scrollTo({
-        top: document.querySelector('.tab-nav').offsetTop,
-        behavior: 'smooth'
-      });
-
+    function tabFromUrl() {
+      const tab = location.hash.slice(1);
+      return allowedTabs.includes(tab) ? tab : 'home';
     }
 
-    tabButtons.forEach(function(button) {
+    function showTab(tabName, updateUrl = false) {
+      if (!allowedTabs.includes(tabName)) tabName = 'home';
 
-      button.addEventListener('click', function() {
-
-        showTab(button.getAttribute('data-tab'));
-
+      tabSections.forEach(section => {
+        section.classList.toggle('active', section.id === 'panel-' + tabName);
       });
 
+      tabButtons.forEach(button => {
+        const active = button.dataset.tab === tabName;
+        button.classList.toggle('active', active);
+        if (active) button.setAttribute('aria-current', 'page');
+        else button.removeAttribute('aria-current');
+      });
+
+      if (updateUrl) {
+        const url = location.pathname + location.search +
+          (tabName === 'home' ? '' : '#' + tabName);
+        if (url !== location.pathname + location.search + location.hash) {
+          history.pushState(null, '', url);
+        }
+      }
+    }
+
+    tabButtons.forEach(button => {
+      button.addEventListener('click', () => showTab(button.dataset.tab, true));
     });
 
+    window.addEventListener('popstate', () => showTab(tabFromUrl()));
+    window.addEventListener('hashchange', () => showTab(tabFromUrl()));
 
-    /* ====================================================== */
-    /* OPEN CORRECT TAB FROM URL                              */
-    /* ====================================================== */
+    // Initial load and refresh always begin at the top of the page.
+    showTab(tabFromUrl());
+    window.scrollTo(0, 0);
+    window.addEventListener('pageshow', event => {
+      if (!event.persisted) window.scrollTo(0, 0);
+    });
 
-    const initialTab = window.location.hash.substring(1);
-
-    const allowedTabs = [
-      'home',
-      'publications',
-      'events',
-      'teaching',
-      'contact'
-    ];
-
-    if (initialTab && allowedTabs.includes(initialTab)) {
-
-      showTab(initialTab);
-
-    } else {
-
-      showTab('home');
-
-    }
-
-
-    /* ====================================================== */
-    /* COPYRIGHT YEAR                                         */
-    /* ====================================================== */
-
-    document.getElementById('year').textContent =
-      new Date().getFullYear();
-
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 
 </body>
