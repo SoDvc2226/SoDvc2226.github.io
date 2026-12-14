@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -492,6 +493,7 @@
 
     .pub-links {
       display: inline-flex;
+      flex-wrap: wrap;
       gap: 0.35rem;
 
       margin-left: 0.55rem;
@@ -515,6 +517,11 @@
 
       text-decoration: none;
       letter-spacing: 0.01em;
+
+      transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        color 0.15s ease;
     }
 
     .pub-link:hover {
@@ -610,11 +617,24 @@
       margin-top: 0.18rem;
     }
 
-    .event-role {
-      display: inline-block;
 
-      margin-top: 0.4rem;
-      padding: 0.08rem 0.48rem;
+    /* Event roles and resource links */
+
+    .event-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+
+      gap: 0.4rem;
+
+      margin-top: 0.45rem;
+    }
+
+    .event-role {
+      display: inline-flex;
+      align-items: center;
+
+      padding: 0.1rem 0.48rem;
 
       border-radius: 4px;
       border: 1px solid var(--line);
@@ -633,8 +653,43 @@
       border-color: #e0d9f1;
     }
 
+    .event-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+
+      padding: 0.1rem 0.48rem;
+
+      border: 1px solid #cfc8e7;
+      border-radius: 4px;
+
+      background: #f7f5fc;
+      color: var(--accent-dark);
+
+      font-size: 0.76rem;
+      font-weight: 600;
+      line-height: 1.5;
+
+      text-decoration: none;
+
+      transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        color 0.15s ease;
+    }
+
+    .event-link:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+
+    .event-link i {
+      font-size: 0.72rem;
+    }
+
     .event-talk {
-      margin: 0.3rem 0 0;
+      margin: 0.35rem 0 0;
 
       color: var(--muted);
 
@@ -772,6 +827,10 @@
         gap: 0.75rem;
       }
 
+      .event-actions {
+        gap: 0.35rem;
+      }
+
     }
 
   </style>
@@ -789,7 +848,7 @@
 
     <img
       src="assets/profile.jpeg"
-      alt="Profile photo"
+      alt="Profile photo of Srećko Đurašinović"
       class="profile"
     >
 
@@ -1135,6 +1194,7 @@
 
       <ul class="event-list" aria-label="Events in 2026">
 
+
         <!-- IMS-NUS -->
 
         <li class="event-item">
@@ -1144,7 +1204,11 @@
           <div>
 
             <div class="event-name">
-              <a href="https://ims.nus.edu.sg/events/optimizationmatrices/">
+              <a
+                href="https://ims.nus.edu.sg/events/optimizationmatrices/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Optimization over Matrices:
                 From Data Science to Quantum Computing
               </a>
@@ -1154,7 +1218,23 @@
               Institute for Mathematical Sciences (IMS), NUS, Singapore
             </div>
 
-            <span class="event-role invited">Invited talk</span>
+            <div class="event-actions">
+
+              <span class="event-role invited">
+                Invited talk
+              </span>
+
+              <a
+                href="assets/slides/OptimMatrices-IMS-Dec2026.pdf"
+                class="event-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="far fa-file-pdf" aria-hidden="true"></i>
+                Slides
+              </a>
+
+            </div>
 
           </div>
 
@@ -1170,7 +1250,11 @@
           <div>
 
             <div class="event-name">
-              <a href="https://austms2026.org.au/">
+              <a
+                href="https://austms2026.org.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 70th Annual Meeting of the Australian Mathematical Society
                 (AustMS)
               </a>
@@ -1180,7 +1264,23 @@
               University of Western Australia, Perth, Australia
             </div>
 
-            <span class="event-role">Contributed talk</span>
+            <div class="event-actions">
+
+              <span class="event-role">
+                Contributed talk
+              </span>
+
+              <a
+                href="assets/slides/AustMS-Dec2026.pdf"
+                class="event-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="far fa-file-pdf" aria-hidden="true"></i>
+                Slides
+              </a>
+
+            </div>
 
           </div>
 
@@ -1203,7 +1303,43 @@
               Seoul, South Korea
             </div>
 
-            <span class="event-role">Oral presentation</span>
+            <div class="event-actions">
+
+              <span class="event-role">
+                Oral presentation
+              </span>
+
+              <a
+                href="https://icml.cc/media/icml-2026/Slides/71052_ZNS423p.pdf"
+                class="event-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="far fa-file-pdf" aria-hidden="true"></i>
+                Slides
+              </a>
+
+              <a
+                href="https://icml.cc/virtual/2026/oral/71052"
+                class="event-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fas fa-play" aria-hidden="true"></i>
+                Video
+              </a>
+
+              <a
+                href="https://icml.cc/media/PosterPDFs/ICML%202026/66790.png?t=1782712942.8639698"
+                class="event-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="far fa-image" aria-hidden="true"></i>
+                Poster
+              </a>
+
+            </div>
 
             <p class="event-talk">
               Mixtures Closest to a Given Measure:
@@ -1231,7 +1367,13 @@
               Edinburgh, United Kingdom
             </div>
 
-            <span class="event-role invited">Invited talk</span>
+            <div class="event-actions">
+
+              <span class="event-role invited">
+                Invited talk
+              </span>
+
+            </div>
 
           </div>
 
@@ -1245,6 +1387,7 @@
       <h3 class="event-year">2025</h3>
 
       <ul class="event-list" aria-label="Events in 2025">
+
 
         <!-- ICCV -->
 
@@ -1283,7 +1426,13 @@
               Los Angeles, USA
             </div>
 
-            <span class="event-role invited">Invited talk</span>
+            <div class="event-actions">
+
+              <span class="event-role invited">
+                Invited talk
+              </span>
+
+            </div>
 
           </div>
 
@@ -1306,7 +1455,23 @@
               Singapore
             </div>
 
-            <span class="event-role">Poster presentation</span>
+            <div class="event-actions">
+
+              <span class="event-role">
+                Poster presentation
+              </span>
+
+              <a
+                href="https://iclr.cc/media/PosterPDFs/ICLR%202025/30678.png?t=1745287626.8086176"
+                class="event-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="far fa-image" aria-hidden="true"></i>
+                Poster
+              </a>
+
+            </div>
 
             <p class="event-talk">
               Verifying Properties of Binary Neural Networks
@@ -1334,7 +1499,13 @@
               University of Konstanz, Konstanz, Germany
             </div>
 
-            <span class="event-role">Winter school</span>
+            <div class="event-actions">
+
+              <span class="event-role">
+                Winter school
+              </span>
+
+            </div>
 
           </div>
 
@@ -1357,7 +1528,13 @@
               Inria Université Côte d’Azur, Nice, France
             </div>
 
-            <span class="event-role">Research school</span>
+            <div class="event-actions">
+
+              <span class="event-role">
+                Research school
+              </span>
+
+            </div>
 
           </div>
 
